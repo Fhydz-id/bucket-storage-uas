@@ -1,0 +1,29 @@
+:root{--bg:#f4f6f5;--card:#fff;--tx:#1d2b27;--mut:#7a8884;--bd:#dfe5e3;--pri:#0f7a63;--sel:#dff0ea;--red:#c0392b}
+@media(prefers-color-scheme:dark){:root{--bg:#161a19;--card:#1f2523;--tx:#e6eeeb;--mut:#8fa09b;--bd:#323b38;--pri:#1fa584;--sel:#23342f;--red:#e5655a}}
+*{box-sizing:border-box}
+body{margin:0;font:14px system-ui,sans-serif;background:var(--bg);color:var(--tx);height:100vh;display:flex}
+aside{width:230px;background:var(--card);border-right:1px solid var(--bd);padding:16px;display:flex;flex-direction:column}
+aside h1{font-size:16px;margin:0 0 12px}
+button{font:inherit;cursor:pointer;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:6px;padding:6px 12px}
+button:disabled{opacity:.5;cursor:wait}
+button.pri{background:var(--pri);border-color:var(--pri);color:#fff}
+button.red{color:var(--red)}
+#bl{flex:1;overflow:auto;margin-top:10px}
+.b{display:flex;justify-content:space-between;padding:8px 10px;border-radius:6px;cursor:pointer;font-size:13px}
+.b:hover,.b.on{background:var(--sel)}.b span{color:var(--mut)}
+#tot{font-size:11px;color:var(--mut);padding-top:10px}
+main{flex:1;padding:16px 20px;overflow:auto}
+.top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.top h2{margin:0;font-size:16px;color:var(--pri);flex:1;min-width:120px}
+input[type=search]{padding:6px 10px;border:1px solid var(--bd);border-radius:6px;background:var(--card);color:var(--tx)}
+#dz{margin:14px 0 6px;border:1.5px dashed var(--bd);border-radius:8px;padding:12px;text-align:center;color:var(--mut)}
+#dz.over{border-color:var(--pri);background:var(--sel)}
+#st{min-height:18px;font-size:12px;color:var(--pri);margin-bottom:4px}
+#bc{margin:8px 0;font-size:13px}#bc a{color:var(--pri);cursor:pointer}
+.list{background:var(--card);border:1px solid var(--bd);border-radius:8px}
+.r{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--bd)}
+.r:last-child{border:0}.r .n{flex:1;word-break:break-all}.r .n.f{cursor:pointer}
+.r .n a{color:inherit}
+.r small{color:var(--mut)}.empty{padding:36px;text-align:center;color:var(--mut)}
+.r button{padding:3px 8px;font-size:12px}
+@media(max-width:640px){body{flex-direction:column;height:auto}aside{width:auto}}
